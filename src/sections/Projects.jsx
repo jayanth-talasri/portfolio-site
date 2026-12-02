@@ -2,6 +2,20 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+    title: "Arka-AI",
+
+    description:
+      "AI-powered solar energy optimization platform that forecasts household solar generation and recommends the best energy usage schedule to maximize savings and self-consumption.",
+
+    tech: ["React", "FastAPI", "PostgreSQL", "Python", "JavaScript"],
+
+    github:
+      "https://github.com/jayanth-talasri/Arka_AI",
+
+    link: "https://arka-ai.vercel.app/",
+  },
+  
+  {
     title: "Solar Irradiance Forecasting using Deep Learning",
 
     description:
@@ -37,17 +51,7 @@ const projects = [
       "https://github.com/jayanth-talasri/Movie_Mazic",
   },
 
-  {
-    title: "Arka-AI (In Progress)",
-
-    description:
-      "AI-powered solar energy optimization platform that forecasts household solar generation and recommends the best energy usage schedule to maximize savings and self-consumption.",
-
-    tech: ["React", "FastAPI", "PostgreSQL", "Python", "JavaScript"],
-
-    github:
-      "https://github.com/jayanth-talasri/Arka_AI",
-  },
+  
 ];
 
 function Projects() {
